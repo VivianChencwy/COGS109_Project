@@ -1,6 +1,6 @@
-# EEG Experiments - LDA Classifier Version
+# Visual Oddball Classification
 
-This is a simplified version of the EEG experiments codebase that only includes support for LDA (Linear Discriminant Analysis) classifier.
+This is a simplified version of the Visual Oddball codebase that only includes support for LDA (Linear Discriminant Analysis) classifier.
 
 ## Project Structure
 
@@ -23,14 +23,14 @@ Project/
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.10+
 - conda environment (recommended)
 
 ## Installation
 
 1. Create and activate conda environment:
 ```bash
-conda create -n eeg python=3.8
+conda create -n eeg python=3.11
 conda activate eeg
 ```
 
@@ -45,7 +45,7 @@ Edit `config.py` to configure your experiment:
 
 - **Dataset selection**: Choose between P3, AVO, or combined datasets
 - **Electrode list**: Select 'common' or 'all' channels
-- **Classifier**: Set to 'lda' (only option in this version)
+- **Classifier**: Set to 'lda' or other new models
 - **Training mode**: Choose between separate subject or pooled training
 - **Random seeds**: Configure seeds for reproducibility
 
@@ -57,7 +57,14 @@ Run experiments with:
 python main.py
 ```
 
-## Dataset Paths
+## Datasets
+
+### Download Links
+
+- **P3 dataset**: Download the "P3 Raw Data BIDS-Compatible" folder from [OSF](https://osf.io/etdkz/files/osfstorage)
+- **AVO dataset** (ds005863): Download from [NEMAR](https://nemar.org/dataexplorer/detail?dataset_id=ds005863)
+
+### Dataset Paths
 
 By default, the code expects datasets at:
 - P3 dataset: `../P3_Raw_Data_BIDS-Compatible`
@@ -81,6 +88,5 @@ Update `P3_DATA_DIR` and `AVO_DATA_DIR` in `config.py` to match your dataset loc
 ## Notes
 
 - This simplified version only supports LDA classifier
-- For neural network models (ShallowFBCSPNet), use the full version of the codebase
 - The code automatically balances datasets by sampling standard events to match oddball events
 
