@@ -61,7 +61,7 @@ python main.py
 
 ### Download Links
 
-- **P3 dataset**: Download the "P3 Raw Data BIDS-Compatible" folder from [OSF](https://osf.io/etdkz/files/osfstorage)
+- **P3 dataset**: Download the "P3 Raw Data BIDS-Compatible" folder from [OSF](https://osf.io/etdkz/files)
 - **AVO dataset** (ds005863): Download from [NEMAR](https://nemar.org/dataexplorer/detail?dataset_id=ds005863)
 
 ### Dataset Paths
